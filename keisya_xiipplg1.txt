@@ -1,0 +1,25 @@
+1. konsep VCS dan Masalah Penumpukan File
+VCS (Version Control System) adalah sistem untuk mencatat dan mengelola perubahan file atau dokumen.
+Perubahan yang dicatat:
+- Penambahan dan penghapusan isi.
+- Pengeditan dokumen.
+- Waktu perubahan.
+- Identitas pengguna.
+- Riwayat versi.
+VCS mengatasi penumpukan file karena semua revisi tersimpan dalam satu tempat sehingga tidak perlu membuat banyak salinan menggunakan Save As. File juga dapat dikembalikan ke versi sebelumnya.
+
+2. Kolaborasi Tim
+Git menggunakan fitur branch sehingga setiap anggota dapat mengerjakan bagian masing-masing secara bersamaan. Setelah selesai, kode digabungkan menggunakan fitur *merge* ke dalam kode utama tanpa harus menunggu anggota lain.
+
+3. Perbedaan Git dan GitHub
+-Cara kerja: Git merupakan aplikasi VCS yang dijalankan secara lokal, sedangkan GitHub merupakan platform online yang diakses melalui internet.
+-Kepemilikan: Git dikembangkan oleh komunitas pengembang, sedangkan GitHub dimiliki oleh Microsoft.
+-Fungsi: Git digunakan untuk mengelola versi dan perubahan kode, sedangkan GitHub digunakan untuk menyimpan kode dan mendukung kolaborasi tim.
+
+4. Kelebihan dan Kekurangan Git
+Kelebihan:
+1. Melacak perubahan kode dengan mudah.
+2. Memudahkan kerja sama tim.
+Kekurangan:
+1. Membutuhkan pemahaman perintah Git.
+2. Dapat terjadi konflik saat penggabungan kode.
