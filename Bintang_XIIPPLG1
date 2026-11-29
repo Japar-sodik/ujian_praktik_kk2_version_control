@@ -1,0 +1,32 @@
+1. Konsep VCS & Masalah Penumpukan File
+Version Control System (VCS) adalah sistem yang digunakan untuk mencatat dan mengelola setiap perubahan pada file atau proyek, sehingga kita bisa melihat riwayat perubahan dan mengembalikan file ke versi sebelumnya.
+
+Perubahan yang dicatat oleh VCS antara lain:
+- Penambahan, penghapusan, dan pengeditan file.
+- Waktu terjadinya perubahan.
+- Identitas orang yang melakukan perubahan.
+- Keterangan atau pesan tentang perubahan yang dilakukan.
+VCS dapat mengatasi masalah file revisi yang menumpuk karena semua perubahan tersimpan dalam satu tempat dan memiliki riwayat versi. Jadi, kita tidak perlu membuat banyak file menggunakan Save As seperti TugasAkhir_revisi1, TugasAkhir_revisi2, dan seterusnya.
+
+2. Kolaborasi Tim
+Git membantu tiga orang dalam satu tim bekerja secara bersamaan tanpa harus menunggu anggota lain menyelesaikan pekerjaannya.
+
+Caranya, setiap anggota membuat branch masing-masing:
+- Anggota 1 mengerjakan fitur luas segitiga.
+- Anggota 2 mengerjakan fitur luas persegi.
+- Anggota 3 mengerjakan fitur luas trapesium.
+Setelah selesai, setiap anggota bisa menggabungkan hasil pekerjaannya ke branch utama menggunakan fitur merge. Git juga membantu mendeteksi jika ada konflik kode (merge conflict), sehingga konflik tersebut bisa diperbaiki sebelum digabungkan.
+
+3. Perbedaan Git dan GitHub
+Git	GitHub
+Git adalah sistem untuk mengelola versi kode atau file.	GitHub adalah platform online untuk menyimpan dan mengelola repository Git.
+Bisa digunakan secara offline di komputer.	Membutuhkan internet untuk mengakses layanan online-nya.
+Dikembangkan oleh Linus Torvalds dan bersifat open source.	Dimiliki oleh Microsoft dan menyediakan fitur kolaborasi seperti Pull Request, Issues, dan Code Review.
+
+4. Kelebihan & Kekurangan Git
+Kelebihan Git:
+1. Dapat mencatat setiap perubahan file sehingga pengguna bisa melihat riwayat dan mengembalikan versi sebelumnya.
+2. Memudahkan kerja sama tim karena beberapa orang bisa mengerjakan bagian yang berbeda secara bersamaan.
+Kekurangan Git:
+1. Membutuhkan pemahaman tentang perintah dan cara kerja Git, terutama bagi pemula.
+2. Jika terjadi merge conflict, pengguna harus menyelesaikannya secara manual agar kode bisa digabungkan dengan benar.
