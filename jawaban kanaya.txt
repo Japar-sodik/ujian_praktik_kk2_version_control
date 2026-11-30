@@ -1,0 +1,36 @@
+JAWABAN UJIAN PRAKTIK KK2
+Kelas: XII PPLG1
+Nama: kanaya yustia rudianto
+
+1. Konsep VCS & Masalah Penumpukan File
+
+Version Control System (VCS) adalah sistem yang digunakan untuk mencatat, mengelola, dan melacak setiap perubahan pada file atau kode program. Perubahan yang dicatat meliputi penambahan, penghapusan, dan pengeditan file, waktu perubahan, serta identitas pengguna yang melakukan perubahan.
+
+VCS dapat mengatasi masalah penumpukan file akibat penggunaan Save As karena seluruh riwayat perubahan tersimpan secara terstruktur dalam satu repository.
+ Dengan demikian, pengguna dapat melihat, membandingkan, dan mengembalikan file ke versi sebelumnya tanpa harus membuat banyak salinan file.
+
+ 2. Kolaborasi Tim
+
+Git membantu kerja sama tiga orang dalam pembuatan aplikasi hitung luas bangun datar dengan menyediakan fitur branch. 
+Setiap anggota dapat mengerjakan bagian masing-masing secara bersamaan, seperti perhitungan luas segitiga, persegi, dan trapesium tanpa harus menunggu anggota lain selesai.
+
+Setelah setiap anggota menyelesaikan tugasnya, kode dapat digabungkan menggunakan fitur merge. Jika terdapat konflik pada kode, Git akan membantu mendeteksi konflik tersebut sehingga anggota tim dapat memperbaikinya bersama-sama.
+
+ 3. Perbedaan Git dan GitHub
+
+Berikut tiga perbedaan utama antara Git dan GitHub:
+
+1. Pengertian:Git adalah sistem Version Control System untuk mengelola dan mencatat perubahan file, sedangkan GitHub adalah platform online untuk menyimpan repository Git.
+2. Cara kerja: Git dapat digunakan secara lokal tanpa koneksi internet, sedangkan GitHub membutuhkan koneksi internet untuk mengakses layanan online-nya.
+3. Fungsi: Git digunakan untuk mengelola riwayat perubahan kode, sedangkan GitHub menyediakan fitur kolaborasi seperti Pull Request, Issues, dan penyimpanan repository secara online.
+
+4. Kelebihan dan Kekurangan Git
+
+Kelebihan Git:
+1. Dapat digunakan secara offline karena seluruh riwayat perubahan tersimpan di komputer lokal.
+2. Memudahkan kolaborasi tim melalui fitur branch dan merge sehingga beberapa orang dapat mengerjakan proyek secara bersamaan.
+
+ekurangan Git:
+1. Membutuhkan pemahaman mengenai perintah dan konsep Git sehingga cukup sulit bagi pengguna pemula.
+2. Dapat terjadi merge conflict ketika beberapa pengguna mengubah bagian file yang sama sehingga perlu dilakukan penyelesaian konflik secara manual.
+
