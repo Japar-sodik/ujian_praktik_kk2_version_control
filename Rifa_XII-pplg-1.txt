@@ -1,0 +1,30 @@
+EVALUASI PEMAHAMAN KONSEPTUAL & ANALISIS KASUS
+Nama: Muhamad Rifa Fauzan
+Kelas: XII pplg 1
+
+1.	Konsep VSC & masalah penumpukan file
+VSC Adalah sistem yang dipakai untuk mengelola dan mencatat perubahan pada file dari waktu ke waktu, perubahannya Adalah isi file, siapa yang mengubahnya, kapan diubahnya, dan Riwayat perubahnnya.
+Karena cara kerja VSC yang menyimpan file perubahan dan mencatat Riwayat perubahannya, cukup tekan commit untuk push dan akan muncul Riwayat perubahannya di bawah.
+
+2.	Kolaborasi tim
+Setiap anggota bisa mengerjakan bagiannya masing-masing, saat sudah selesai kode dapat digabungkan menjadi satu tanpa harus menunggu teman yang lain.
+
+3.	Perbedaan git & github
+Git:	
+Adalah software version control..
+Bisa diakses local dilaptop.
+Mengelola Riwayat perubahan .
+
+Github:
+Adalah platform online yang digunakan untuk menyimpan repository git.
+Diakses harus menggunakan internet.
+Memfasilitasi kolaborasai tim, dan pengelolaan repository.
+4.	Kekurangan & kelebihan git
+Kelebihan: 
+dapat mencatat Riwayat perubahan dan mengembalikan file ke versi sebelumnya.
+Memudahkan tim karena bisa mengerjakan tugas tanpa menunggu teman yg lain.
+
+Kekurangan:
+Bisa terjadi konflik atau masalah saat ada orang yang push file yang sama.
+Perlu memahami perintah dan konsep gitnya terlebih dahulu.
+
