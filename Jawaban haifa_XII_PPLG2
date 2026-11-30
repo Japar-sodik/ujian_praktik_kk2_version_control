@@ -1,0 +1,34 @@
+Nama: Haifa Nawal Azka
+Kelas:
+
+
+1. Konsep VCS dan Masalah Penumpukan File**
+
+VCS (*Version Control System*) adalah sistem yang digunakan untuk menyimpan dan mengatur riwayat perubahan file. 
+Dengan VCS, kita bisa mengetahui siapa yang mengubah file, kapan perubahan dilakukan, dan bagian apa saja yang 
+diubah. Jadi, kita tidak perlu membuat banyak salinan file dengan nama berbeda setiap kali ada perubahan, 
+seperti `TugasAkhir_rev1.docx` atau `TugasAkhir_fix.docx`, karena semua riwayat perubahan sudah tersimpan di dalam 
+sistem.
+
+2. Kolaborasi Tim
+
+Git memiliki fitur *branch* yang memungkinkan beberapa orang mengerjakan tugas secara bersamaan tanpa 
+harus menunggu satu sama lain. Misalnya, tiga orang mengerjakan bagian segitiga, persegi, dan trapesium di cabang 
+masing-masing. Setelah selesai, hasil pekerjaan tersebut bisa digabungkan (*merge*) ke cabang utama. 
+Jika ada perubahan yang bertabrakan (*conflict*), Git akan memberikan tanda sehingga bisa diperbaiki.
+
+3. Perbedaan Git dan GitHub
+
+Git dan GitHub memiliki fungsi yang berbeda. Git merupakan aplikasi yang digunakan untuk mencatat dan mengatur 
+perubahan file di komputer, sehingga tetap bisa digunakan tanpa internet. Sementara itu, GitHub merupakan layanan 
+online untuk menyimpan repositori dan memudahkan kerja sama dengan orang lain. Git lebih berfokus pada riwayat 
+perubahan, *branch*, dan *merge*, sedangkan GitHub menyediakan fitur seperti *Pull Request*, *Issues*, dan *Fork*
+untuk mendukung kolaborasi.
+
+4. Kelebihan dan Kekurangan Git
+
+Git memiliki beberapa kelebihan, salah satunya dapat digunakan tanpa internet karena riwayat perubahan tersimpan di 
+komputer. Selain itu, Git juga membantu mengatur file dan memudahkan pengguna melihat perubahan yang pernah dilakukan. 
+Namun, Git juga memiliki kekurangan, yaitu cukup sulit dipahami oleh pemula karena memiliki beberapa perintah dan 
+istilah yang perlu dipelajari. Git juga kurang cocok untuk mengelola file berukuran besar karena dapat membuat ukuran 
+repositori menjadi semakin besar.
